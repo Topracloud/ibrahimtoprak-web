@@ -865,7 +865,8 @@
     /* === Guides strip + nav dropdown + contact align === */
     .contact-grid { align-items: start; }
     .guides { background: var(--white); border-bottom: 1px solid var(--border); }
-    .guides-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; padding: 28px 0; }
+    .guides-inner { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; padding: 28px 0; }
+    @media (max-width: 1024px) { .guides-inner { grid-template-columns: 1fr 1fr; } }
     .guide-card { display: flex; align-items: center; gap: 18px; padding: 22px 24px; border: 1px solid var(--border); border-radius: var(--r-md); background: var(--cream, #FBF7F2); transition: transform .25s, box-shadow .25s, border-color .25s; }
     .guide-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); border-color: var(--border-gold); }
     .guide-icon { width: 48px; height: 48px; border-radius: 12px; background: var(--gold-pale); color: var(--gold); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
@@ -1101,7 +1102,7 @@
             <div class="nav-dd-menu"><div class="nav-dd-inner">
               <a href="/en/keratoconus/">Keratoconus Guide</a>
               <a href="/en/laser-eye-surgery/">Laser Eye Surgery Guide</a>
-            </div></div>
+            <a href="/en/keratoconus/laser-assisted-cross-linking/">Laser-Assisted Cross-Linking</a></div></div>
           </div>
           <a href="#cerrahi">Surgeries</a>
           <a href="#akademik">Academic Profile</a>
@@ -1233,6 +1234,11 @@
       <a href="/en/laser-eye-surgery/" class="guide-card reveal reveal-delay-1">
         <div class="guide-icon"><svg viewBox="0 0 24 24"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg></div>
         <div><div class="guide-kicker">Patient Guide</div><div class="guide-title">Laser Eye Surgery</div><div class="guide-desc">PRK, No-Touch, LASIK, SMILE; who is not a candidate; phakic IOL alternative</div></div>
+        <span class="guide-arrow">→</span>
+      </a>
+      <a href="/en/keratoconus/laser-assisted-cross-linking/" class="guide-card reveal reveal-delay-2">
+        <div class="guide-icon"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm0 18a8 8 0 110-16 8 8 0 010 16zm-1-13h2v6h-2zm0 8h2v2h-2z"/></svg></div>
+        <div><div class="guide-kicker">Patient Guide</div><div class="guide-title">Laser-Assisted (No-Touch) Cross-Linking</div><div class="guide-desc">Cretan and Athens protocols: can we stop the disease and improve vision at the same time?</div></div>
         <span class="guide-arrow">→</span>
       </a>
     </div>

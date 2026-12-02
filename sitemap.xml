@@ -64,4 +64,20 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.ibrahimtoprak.com/keratokonus/cocuklarda-keratokonus/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.ibrahimtoprak.com/en/keratoconus/keratoconus-in-children/"/>
   </url>
+  <url>
+    <loc>https://www.ibrahimtoprak.com/keratokonus/lazerli-cross-linking/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.ibrahimtoprak.com/keratokonus/lazerli-cross-linking/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ibrahimtoprak.com/en/keratoconus/laser-assisted-cross-linking/"/>
+  </url>
+  <url>
+    <loc>https://www.ibrahimtoprak.com/en/keratoconus/laser-assisted-cross-linking/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.ibrahimtoprak.com/keratokonus/lazerli-cross-linking/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ibrahimtoprak.com/en/keratoconus/laser-assisted-cross-linking/"/>
+  </url>
 </urlset>
