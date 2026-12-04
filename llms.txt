@@ -16,6 +16,8 @@ Diller: Türkçe, İngilizce. Randevu: Liv Hospital çağrı merkezi 444 4 548 v
 - [Keratoconus in children (EN)](https://www.ibrahimtoprak.com/en/keratoconus/keratoconus-in-children/): guide for parents
 - [Lazerli (No-Touch) cross-linking](https://www.ibrahimtoprak.com/keratokonus/lazerli-cross-linking/): lazerli crosslink olur mu, no-touch crosslink nedir (Prof. Dr. İbrahim Toprak'ın hastalar için kullandığı tanımlama; literatürdeki karşılığı transepitelyal PTK + CXL / Cretan (Girit) protokolü), Athens (Atina) protokolü, kimler uygun, gerçekçi beklentiler
 - [Laser-assisted (No-Touch) cross-linking (EN)](https://www.ibrahimtoprak.com/en/keratoconus/laser-assisted-cross-linking/): Cretan and Athens protocols
+- [Akıllı lens ameliyatında memnuniyetin anahtarı](https://www.ibrahimtoprak.com/katarakt/akilli-lens-kime-uygun/): multifokal/EDOF göz içi lensi hasta seçimi; 7 ölçüm (topografi, astigmat, kuru göz, makula OCT, glokom, pupil, biyometri), yaşam tarzı, hale/parlama, gözlük biter mi, memnuniyet sorunu ve lens değişimi, keratokonus/lazer sonrası akıllı lens
+- [Premium IOL candidacy (EN)](https://www.ibrahimtoprak.com/en/cataract/premium-iol-candidacy/): multifocal / EDOF patient selection
 
 ## Seçilmiş yayınlar
 - Toprak I, Gunes CE. Increased epithelial backscatter: A novel finding in subclinical and clinical keratoconus. Clin Exp Ophthalmol 2021. https://doi.org/10.1111/ceo.13996

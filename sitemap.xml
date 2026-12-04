@@ -80,4 +80,20 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.ibrahimtoprak.com/keratokonus/lazerli-cross-linking/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.ibrahimtoprak.com/en/keratoconus/laser-assisted-cross-linking/"/>
   </url>
+  <url>
+    <loc>https://www.ibrahimtoprak.com/katarakt/akilli-lens-kime-uygun/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.ibrahimtoprak.com/katarakt/akilli-lens-kime-uygun/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ibrahimtoprak.com/en/cataract/premium-iol-candidacy/"/>
+  </url>
+  <url>
+    <loc>https://www.ibrahimtoprak.com/en/cataract/premium-iol-candidacy/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.ibrahimtoprak.com/katarakt/akilli-lens-kime-uygun/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ibrahimtoprak.com/en/cataract/premium-iol-candidacy/"/>
+  </url>
 </urlset>
