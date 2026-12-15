@@ -112,4 +112,20 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.ibrahimtoprak.com/keratokonus/cairs-kornea-ici-halka/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.ibrahimtoprak.com/en/keratoconus/cairs-corneal-ring-segments/"/>
   </url>
+  <url>
+    <loc>https://www.ibrahimtoprak.com/katarakt/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.ibrahimtoprak.com/katarakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ibrahimtoprak.com/en/cataract/"/>
+  </url>
+  <url>
+    <loc>https://www.ibrahimtoprak.com/en/cataract/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.ibrahimtoprak.com/katarakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ibrahimtoprak.com/en/cataract/"/>
+  </url>
 </urlset>

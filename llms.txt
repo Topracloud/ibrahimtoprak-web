@@ -20,6 +20,8 @@ Diller: Türkçe, İngilizce. Randevu: Liv Hospital çağrı merkezi 444 4 548 v
 - [Premium IOL candidacy (EN)](https://www.ibrahimtoprak.com/en/cataract/premium-iol-candidacy/): multifocal / EDOF patient selection
 - [CAIRS ve kornea içi halka](https://www.ibrahimtoprak.com/keratokonus/cairs-kornea-ici-halka/): CAIRS tedavisi nedir, kornea içi halka kimlere uygulanır, sentetik halkadan farkı; Prof. Dr. İbrahim Toprak'ın adım adım yaklaşımı: önce Cretan (Girit) tipi lazerli cross-linking, görme yetersiz kalırsa femtosaniye lazer tüneline CAIRS veya sentetik halka
 - [CAIRS and intracorneal ring segments (EN)](https://www.ibrahimtoprak.com/en/keratoconus/cairs-corneal-ring-segments/): stepwise keratoconus treatment
+- [Katarakt ameliyatı rehberi](https://www.ibrahimtoprak.com/katarakt/): katarakt (göz perdesi) nedir, belirtileri, katarakt ameliyatı nasıl yapılır, ne kadar sürer, lazerle katarakt ameliyatı (FEMCAT/FACT kanıtları), katarakt lens çeşitleri, ameliyat sonrası süreç; Prof. Dr. İbrahim Toprak, Liv Hospital Ulus, İstanbul
+- [Cataract surgery guide (EN)](https://www.ibrahimtoprak.com/en/cataract/): how it is done, recovery, lens options
 
 ## Seçilmiş yayınlar
 - Toprak I, Gunes CE. Increased epithelial backscatter: A novel finding in subclinical and clinical keratoconus. Clin Exp Ophthalmol 2021. https://doi.org/10.1111/ceo.13996
