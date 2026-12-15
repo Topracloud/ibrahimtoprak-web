@@ -96,4 +96,20 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.ibrahimtoprak.com/katarakt/akilli-lens-kime-uygun/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.ibrahimtoprak.com/en/cataract/premium-iol-candidacy/"/>
   </url>
+  <url>
+    <loc>https://www.ibrahimtoprak.com/keratokonus/cairs-kornea-ici-halka/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.ibrahimtoprak.com/keratokonus/cairs-kornea-ici-halka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ibrahimtoprak.com/en/keratoconus/cairs-corneal-ring-segments/"/>
+  </url>
+  <url>
+    <loc>https://www.ibrahimtoprak.com/en/keratoconus/cairs-corneal-ring-segments/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.ibrahimtoprak.com/keratokonus/cairs-kornea-ici-halka/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ibrahimtoprak.com/en/keratoconus/cairs-corneal-ring-segments/"/>
+  </url>
 </urlset>
