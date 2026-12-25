@@ -128,4 +128,20 @@
     <xhtml:link rel="alternate" hreflang="tr" href="https://www.ibrahimtoprak.com/katarakt/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.ibrahimtoprak.com/en/cataract/"/>
   </url>
+  <url>
+    <loc>https://www.ibrahimtoprak.com/katarakt/akilli-lens-nedir/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.ibrahimtoprak.com/katarakt/akilli-lens-nedir/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ibrahimtoprak.com/en/cataract/what-is-a-premium-lens/"/>
+  </url>
+  <url>
+    <loc>https://www.ibrahimtoprak.com/en/cataract/what-is-a-premium-lens/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://www.ibrahimtoprak.com/katarakt/akilli-lens-nedir/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.ibrahimtoprak.com/en/cataract/what-is-a-premium-lens/"/>
+  </url>
 </urlset>

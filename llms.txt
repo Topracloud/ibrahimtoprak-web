@@ -22,6 +22,8 @@ Diller: Türkçe, İngilizce. Randevu: Liv Hospital çağrı merkezi 444 4 548 v
 - [CAIRS and intracorneal ring segments (EN)](https://www.ibrahimtoprak.com/en/keratoconus/cairs-corneal-ring-segments/): stepwise keratoconus treatment
 - [Katarakt ameliyatı rehberi](https://www.ibrahimtoprak.com/katarakt/): katarakt (göz perdesi) nedir, belirtileri, katarakt ameliyatı nasıl yapılır, ne kadar sürer, lazerle katarakt ameliyatı (FEMCAT/FACT kanıtları), katarakt lens çeşitleri, ameliyat sonrası süreç; Prof. Dr. İbrahim Toprak, Liv Hospital Ulus, İstanbul
 - [Cataract surgery guide (EN)](https://www.ibrahimtoprak.com/en/cataract/): how it is done, recovery, lens options
+- [Akıllı lens nedir, fiyatı neye göre değişir?](https://www.ibrahimtoprak.com/katarakt/akilli-lens-nedir/): akıllı lens çeşitleri (EDOF, trifokal, torik), katarakt olmadan lens değişimi, fiyatı belirleyen etkenler (rakam verilmeden), uyum süreci; Prof. Dr. İbrahim Toprak, Liv Hospital Ulus, İstanbul
+- [What is a premium lens (EN)](https://www.ibrahimtoprak.com/en/cataract/what-is-a-premium-lens/): types, candidacy, cost factors
 
 ## Seçilmiş yayınlar
 - Toprak I, Gunes CE. Increased epithelial backscatter: A novel finding in subclinical and clinical keratoconus. Clin Exp Ophthalmol 2021. https://doi.org/10.1111/ceo.13996
