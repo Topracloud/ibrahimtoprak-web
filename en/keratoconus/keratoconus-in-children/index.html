@@ -1503,5 +1503,22 @@
     }, { passive: true });
   </script>
 
+<style>
+.m-cta{position:fixed;left:0;right:0;bottom:0;z-index:900;display:none;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid rgba(15,51,88,.14);box-shadow:0 -4px 18px rgba(15,51,88,.10);transform:translateY(110%);transition:transform .25s ease}
+.m-cta.on{transform:none}
+.m-cta a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;height:46px;border-radius:8px;font-weight:600;font-size:15px;line-height:1;white-space:nowrap;text-decoration:none}
+.m-cta .w{background:#1FA855;color:#fff}
+.m-cta .t{background:#fff;color:#0F3358;border:1.5px solid #0F3358}
+.m-cta a:focus-visible{outline:3px solid #FF5C00;outline-offset:2px}
+.m-cta svg{width:18px;height:18px;flex:none}
+@media (max-width:900px){.m-cta{display:flex}body{padding-bottom:64px}.scroll-top{bottom:78px!important}}
+@media (max-width:380px){.m-cta{gap:6px;padding-left:8px;padding-right:8px}.m-cta a{font-size:14px;gap:6px}.m-cta svg{width:16px;height:16px}}
+@media (prefers-reduced-motion:reduce){.m-cta{transition:none}}
+</style>
+<nav class="m-cta" id="mcta" aria-label="Contact">
+  <a class="w" href="https://wa.me/905306886880?text=Hello%2C%20I%20would%20like%20some%20information." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 1-2.3.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.1.3.6 1.1 1.4 1.8 1 .9 1.8 1.1 2 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3.1.2.1.7-.1 1.3z"/></svg>Ask on WhatsApp</a>
+  <a class="t" href="tel:+904444548"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call us</a>
+</nav>
+<script>(function(){var b=document.getElementById("mcta");if(!b)return;function s(){b.classList.toggle("on",window.scrollY>300)}addEventListener("scroll",s,{passive:true});s()})();</script>
 </body>
 </html>
